@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+credentials.json
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.log

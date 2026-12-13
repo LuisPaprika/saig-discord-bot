@@ -8,6 +8,7 @@ venv/
 env/
 
 # Environment variables and secrets
+credentials.json
 .env
 .env.*
 !.env.example
